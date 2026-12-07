@@ -46,7 +46,7 @@ public class Day02
 
     public static int Part2(string program)
     {
-        int distance = 0;
+        // int distance = 0;
         Console.WriteLine($"Program for Part2: {program}");
         string[] programChars = [.. program.Select(c => c.ToString())];
         Console.WriteLine($"Program characters: {string.Join(", ", programChars)}");
